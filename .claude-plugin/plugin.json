@@ -1,6 +1,6 @@
 {
   "name": "tier-router",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "description": "Picks Haiku, Sonnet, Opus or Fable for each prompt with a decision model: tev1 or laya locally in Ollama (on CPU or GPU), or Jev in TypeSafe's cloud. Pick which models it may choose. No proxy, no Claude tokens spent on routing.",
   "author": {
     "name": "idan2025"
@@ -75,13 +75,13 @@
       "type": "string",
       "title": "Sonnet model",
       "description": "Model id for normal tasks.",
-      "default": "claude-sonnet-5-5"
+      "default": "claude-sonnet-5-6"
     },
     "opusModel": {
       "type": "string",
       "title": "Opus model",
       "description": "Model id for hard tasks.",
-      "default": "claude-opus-5-5"
+      "default": "claude-opus-5-6"
     },
     "fableModel": {
       "type": "string",

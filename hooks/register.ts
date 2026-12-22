@@ -24,7 +24,7 @@ import { allowed, edge, family, features, profile, request, score, tierFor, TIER
 import { atLeast, CPU_PORT, cpuServer, hasModel, needsNewerOllama, processor, pull, staleModels, upgrade, upgradePlan, version } from './ollama.ts'
 
 /** This plugin's version, shown by `/router`. Kept equal to plugin.json by tests/test_version.py. */
-const VERSION = '0.4.0'
+const VERSION = '0.4.1'
 
 const HYSTERESIS = 0.03
 const TIMEOUT_MS = 8000
@@ -218,8 +218,8 @@ async function setUp($: Engine, cfg: Config, rt: Runtime, ask: 'always' | 'once'
 export const register: Register = (on, options) => {
   const models: Record<Tier, string> = {
     haiku: String(options.haikuModel || 'claude-haiku-5-5'),
-    sonnet: String(options.sonnetModel || 'claude-sonnet-5-5'),
-    opus: String(options.opusModel || 'claude-opus-5-5'),
+    sonnet: String(options.sonnetModel || 'claude-sonnet-5-6'),
+    opus: String(options.opusModel || 'claude-opus-5-6'),
     fable: String(options.fableModel || 'claude-fable-5-2'),
   }
   const enabled = new Set(TIERS.filter(t => isOn(options[FIELDS[t]], DEFAULT_ON[t])))

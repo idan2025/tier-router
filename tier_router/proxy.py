@@ -36,8 +36,8 @@ from . import classify
 UPSTREAM = urllib.parse.urlsplit(os.environ.get("TIER_ROUTER_UPSTREAM", "https://api.anthropic.com"))
 MODELS = {
     "haiku": os.environ.get("TIER_ROUTER_HAIKU", "claude-haiku-5-5"),
-    "sonnet": os.environ.get("TIER_ROUTER_SONNET", "claude-sonnet-5-5"),
-    "opus": os.environ.get("TIER_ROUTER_OPUS", "claude-opus-5-5"),
+    "sonnet": os.environ.get("TIER_ROUTER_SONNET", "claude-sonnet-5-6"),
+    "opus": os.environ.get("TIER_ROUTER_OPUS", "claude-opus-5-6"),
     "fable": os.environ.get("TIER_ROUTER_FABLE", "claude-fable-5-2"),
 }
 # The tiers that may be picked, comma separated; a tier left out goes to the
